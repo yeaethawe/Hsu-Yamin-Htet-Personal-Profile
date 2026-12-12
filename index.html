@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #f1f5f9;
+      padding: 1.5rem;
+      color: #0f172a;
+    }
+    .card {
+      width: 100%;
+      max-width: 380px;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    }
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1rem;
+      border: 3px solid #e2e8f0;
+    }
+    h1 {
+      font-size: 1.4rem;
+      margin-bottom: 0.25rem;
+    }
+    .role {
+      font-size: 0.9rem;
+      color: #64748b;
+      margin-bottom: 1rem;
+    }
+    .bio {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #334155;
+      margin-bottom: 1.5rem;
+    }
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .links a {
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      background: #0f172a;
+      color: #ffffff;
+    }
+    .links a.secondary {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img class="avatar" src="./assets/hsu.jpg" alt="Profile photo" />
+    <h1>Hsu Yamin Htet</h1>
+    <p class="role">UCSH First year student</p>
+    <p class="bio">Right now, I'm studying in section A.</p>
+    <div class="links">
+      <a href="contact.html">Contact</a>
+      <!-- <a href="#portfolio" class="secondary">Projects</a> -->
+    </div>
+  </main>
+</body>
+</html>
